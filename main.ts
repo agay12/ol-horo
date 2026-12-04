@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY_TEXT =
-  "Programmer horoscope: Mercury is in production, so every bug is retrograde's fault - you will merge at 5:59 PM, CI shows green like a lying friend, and by 6:04 you ship the same fix twice while Git blames a coworker who left the company in 2024.";
+  "Wallet horoscope, next week: Mercury retrogrades over your seed phrase, so do not sign anything promising 40 APY; Venus enters your gas fees and you will pay premium prices to watch a transaction fail; lucky chain: none.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
